@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Bela Adormecida - Jogo Mágico</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>👑 A Bela Adormecida 👑</h1>
+  <p>Ajude Aurora a coletar os itens mágicos para despertar do sono eterno!</p>
+
+  <div id="gameArea">
+    <div id="player">👩</div> <!-- Aurora em forma de emoji princesa -->
+  </div>
+
+  <div id="scoreBoard">
+    Pontos: <span id="score">0</span> | Fase: <span id="level">1</span>
+  </div>
+
+  <div id="controls">
+    <button onclick="moveLeft()">⬅️</button>
+    <button onclick="moveRight()">➡️</button>
+  </div>
+
+  <div id="gameOverScreen" class="hidden">
+    <h2>💤 O sono continua...</h2>
+    <p>Você deixou um item mágico escapar!</p>
+    <button onclick="restartGame()">Recomeçar</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

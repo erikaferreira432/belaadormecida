@@ -1,0 +1,143 @@
+body {
+  font-family: 'Trebuchet MS', sans-serif;
+  text-align: center;
+  background: linear-gradient(to top, #a46ec9, #6a4ba3);
+  color: #fff;
+  margin: 0;
+  overflow: hidden;
+}
+
+h1 {
+  margin: 10px 0;
+  color: #ffd6fa;
+  text-shadow: 3px 3px 6px #000;
+  font-size: 2.2em;
+}
+
+#gameArea {
+  position: relative;
+  margin: auto;
+  width: 600px;
+  height: 500px;
+  border: 4px solid #fff;
+  background: url("https://wallpapers.com/images/hd/disney-sleeping-beauty-pbqqbktb1ymgguo6.jpg") no-repeat center/cover;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255, 200, 255, 0.6);
+  touch-action: none;
+}
+
+#player {
+  position: absolute;
+  bottom: 10px;
+  left: 270px;
+  width: 60px;
+  height: 60px;
+  font-size: 42px;
+  text-align: center;
+  line-height: 60px;
+  filter: drop-shadow(0 0 8px #ffb6f9);
+  transition: left 0.3s ease;
+  user-select: none;
+}
+
+.rose {
+  position: absolute;
+  top: 0;
+  width: 40px;
+  height: 40px;
+  font-size: 32px;
+  text-align: center;
+  animation: glow 1s infinite alternate, float 1s infinite alternate;
+  user-select: none;
+}
+
+@keyframes glow {
+  from { filter: drop-shadow(0 0 4px #ff66cc); }
+  to { filter: drop-shadow(0 0 10px #ffd6fa); }
+}
+
+@keyframes float {
+  from { transform: translateY(0px); }
+  to { transform: translateY(6px); }
+}
+
+.feedback {
+  position: absolute;
+  color: #ffebff;
+  font-weight: bold;
+  font-size: 20px;
+  animation: rise 1s forwards;
+  pointer-events: none;
+}
+
+@keyframes rise {
+  from { opacity: 1; transform: translateY(0); }
+  to { opacity: 0; transform: translateY(-40px); }
+}
+
+#scoreBoard {
+  margin: 15px;
+  font-size: 22px;
+  font-weight: bold;
+  background: rgba(0,0,0,0.5);
+  display: inline-block;
+  padding: 8px 15px;
+  border-radius: 12px;
+}
+
+#controls {
+  margin-top: 10px;
+}
+
+#controls button {
+  font-size: 30px;
+  padding: 12px 25px;
+  margin: 5px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #fbc8f8;
+  color: #000;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  transition: transform 0.3s, background 0.3s;
+}
+
+#controls button:hover {
+  background: #fff;
+  transform: scale(1.1);
+}
+
+#gameOverScreen {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(70, 20, 100, 0.95);
+  padding: 30px;
+  border-radius: 20px;
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(255,200,255,0.7);
+}
+
+#gameOverScreen button {
+  margin-top: 15px;
+  padding: 12px 20px;
+  font-size: 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #fbc8f8;
+  color: #000;
+  transition: transform 0.3s, background 0.3s;
+}
+
+#gameOverScreen button:hover {
+  background: #fff;
+  transform: scale(1.1);
+}
+
+.hidden {
+  display: none;
+}
